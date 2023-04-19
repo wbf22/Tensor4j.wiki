@@ -7,7 +7,14 @@ If you're looking for a lightweight java library for doing multidimensional math
 
 
 # Getting Started
+Maven dependency:
+```
+    coming soon
+```
 
+or in maven central https://mvnrepository.com/artifact/org.tensor4j/comingSoon
+
+Alternatively clone the repo and run 'mvn clean install' to build the jar file.
 
 # Usage
 Here's a list of provided methods:
