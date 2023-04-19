@@ -41,10 +41,10 @@ Here's a list of provided methods:
 ### Creating an tensor
 Create a random 3d tensor with 
 ```
-Tensor3d a = new Tensor3d(3, 1, 2);
+Tensor3d myTensor = new Tensor3d(3, 1, 2);
 ```
 
-The creates a tensor that has this shape after calling the toString method
+This creates a tensor that has this shape after calling the toString method
 ```
 [
  [0.0939, 0.4056, 0.4940]
@@ -54,7 +54,28 @@ The creates a tensor that has this shape after calling the toString method
 
 All other tensor types (Tensor1d, Tensor2d ...) work the same way.
 
+You can also use this to create a tensor filled with the same number
+```
+Tensor3d myTensor = new Tensor3d(2, 2, 3, 10.0);
+```
 
+This creates a tensor full of 10.0s of this shape
+```
+[
+ [10.0000, 10.0000]
+ [10.0000, 10.0000]
+]
+[
+ [10.0000, 10.0000]
+ [10.0000, 10.0000]
+]
+[
+ [10.0000, 10.0000]
+ [10.0000, 10.0000]
+]
+```
+
+Use Tensor#d.ones(#, #, #...) and Tensor#d.zeros(#, #, #...) to quickly create tensor of all zeros or ones.
 
 
 Tensor4j supports up to 16 dimensional tensors of any length theoretically. So a matrix/tensor of dimensions 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 is possible. (crazy)
