@@ -75,7 +75,7 @@ This creates a tensor full of 10.0s of this shape
 ]
 ```
 
-Use Tensor#d.ones(#, #, #...) and Tensor#d.zeros(#, #, #...) to quickly create tensor of all zeros or ones.
+Use `Tensor#d.ones(#, #, #...)` and `Tensor#d.zeros(#, #, #...)` to quickly create tensors of all zeros or ones.
 
 
 Tensor4j supports up to 16 dimensional tensors of any length theoretically. So a matrix/tensor of dimensions 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 is possible. (crazy)
