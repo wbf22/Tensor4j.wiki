@@ -38,7 +38,7 @@ Here's a list of provided methods:
  - vstack, use append
  - transpose, use reshape
 
-### Creating an tensor
+### Creating a tensor
 Create a random 3d tensor with 
 ```
 Tensor3d myTensor = new Tensor3d(3, 1, 2);
@@ -81,6 +81,33 @@ Use `Tensor#d.ones(#, #, #...)` and `Tensor#d.zeros(#, #, #...)` to quickly crea
 Tensor4j supports up to 16 dimensional tensors of any length theoretically. So a matrix/tensor of dimensions 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 x 800 is possible. (crazy)
 
 Since java is strongly typed we couldn't do much more than 16 dimensional arrays. Though they may still be a way that we didn't think of.
+
+
+
+### Multiplication and Dot
+Here's an example of a multiplication of two 3d tensors
+```
+Tensor3d a = new Tensor3d(3, 1, 2, .5);
+Tensor3d b = new Tensor3d(2, 3, 2, 2.0);
+a.set(0,0,0,4.0);
+
+Tensor3d c = matmul(a,b);
+```
+This performs the following operation
+
+ 4 .5 .5    x    2  2           10, 10
+                 2  2     =      3,  3
+                 2  2
+
+.5 .5 .5         2  2
+                 2  2
+                 2  2
+
+This generalizes to higher dimensions.
+
+
+
+
 
 
 
