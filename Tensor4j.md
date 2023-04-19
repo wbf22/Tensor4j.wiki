@@ -3,7 +3,7 @@ Welcome to the Tensor4j wiki!
 
 This library is meant to provide a similar function to numpy in python, howbeit a little simpler and smaller. 
 
-If you're looking for a lightweight java library for doing multidimensional math, this library if for you!
+If you're looking for a lightweight java library for doing multidimensional math, this library is for you!
 
 
 # Getting Started
@@ -41,7 +41,7 @@ Here's a list of provided methods:
 ### Creating a tensor
 Create a random 3d tensor with 
 ```
-Tensor3d myTensor = new Tensor3d(3, 1, 2);
+Tensor3d myTensor = new Tensor3d(3, 2, 1);
 ```
 
 This creates a tensor that has this shape after calling the toString method
